@@ -6,28 +6,28 @@ The Jiahu Script has the basic constructs of a language like C# but you are able
 Jiah Script was written in C# and uses the parsing engine ANTLR4.
 
 # Key Words
-bool 
-string 
-int 
-decimal 
-date
-datetime
-object
-function
-void
-print
-if
-else
-while
-switch
-case
-default
-return
-foreach
-break
-in
-false
-true
+* bool 
+* string 
+* int 
+* decimal 
+* date
+* datetime
+* object
+* function
+* void
+* print
+* if
+* else
+* while
+* switch
+* case
+* default
+* return
+* foreach
+* break
+* in
+* false
+* true
 
 # Usage 
 ## Example 1
@@ -59,3 +59,5 @@ true
 `}`
 
 _More to come_
+
+***
