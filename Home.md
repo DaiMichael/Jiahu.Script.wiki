@@ -31,32 +31,40 @@ Jiah Script was written in C# and uses the parsing engine ANTLR4.
 
 # Usage 
 ## Example 1
-`int count = AddTwoValues(1,5)
+````javascript
+int count = AddTwoValues(1,5)
 
 int AddTwoValues(int a, int b)
 {
-   return a + b
-}`
+    return a + b
+}
+`````
 
 ## Example 2
-`string name = "David" & " " & "Michael"`
+````javascript
+string name = "David" & " " & "Michael"
+````
 
 ## Example 3
-`foreach(int number in {1,2,3,4})`
-`{`
-   `if (number == 2)`
-   `{`
-      `print("The number is " & number)`
-   `}`
-`}`
+````javascript
+foreach(int number in {1,2,3,4})
+{
+   if (number == 2)
+   {
+      print("The number is " & number)
+   }
+}
+````
 
 ## Example 4 
-`string[] names = {"david", "tim", "bob"}`
+````javascript
+string[] names = {"david", "tim", "bob"}
 
-`foreach(string name in names)`
-`{`
-   `print(names)`
-`}`
+foreach(string name in names)
+{
+   print(names)
+}
+````
 
 _More to come_
 
@@ -67,14 +75,16 @@ _More to come_
 This allows you to create out of the box functions to be used by the script. These are .net functions and use attributes to allow compile time checking and description.
 
 ## Example
-`[Function("ToUpper", "Text", "Will change text to uppercase.")]`
-`[Parameter(1, "text", typeof(string))]`
-`[ReturnType(typeof(string))]`
-`public class ToUpperFunction : FunctionBase`
-`{`
-    `public override object Eval(string functionName, object[] parameters)`
-    `{`
-        `CheckParametersAndThrowOnMissMatch(parameters);`
-        `return parameters[0].ToString().ToUpper();`
-    `}`
-`}`
+````
+[Function("ToUpper", "Text", "Will change text to uppercase.")]
+[Parameter(1, "text", typeof(string))]
+[ReturnType(typeof(string))]
+public class ToUpperFunction : FunctionBase
+{
+    public override object Eval(string functionName, object[] parameters)
+    {
+        CheckParametersAndThrowOnMissMatch(parameters);
+        return parameters[0].ToString().ToUpper();
+    }
+}
+````
