@@ -31,12 +31,12 @@ Jiah Script was written in C# and uses the parsing engine ANTLR4.
 
 # Usage 
 ## Example 1
-`int count = AddTwoValues(1,5)`
+`int count = AddTwoValues(1,5)
 
-`int AddTwoValues(int a, int b)`
-`{`
-   `return a + b`
-`}`
+int AddTwoValues(int a, int b)
+{
+   return a + b
+}`
 
 ## Example 2
 `string name = "David" & " " & "Michael"`
