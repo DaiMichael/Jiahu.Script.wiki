@@ -67,14 +67,14 @@ _More to come_
 This allows you to create out of the box functions to be used by the script. These are .net functions and use attributes to allow compile time checking and description.
 
 ## Example
-[Function("ToUpper", "Text", "Will change text to uppercase.")]
-[Parameter(1, "text", typeof(string))]
-[ReturnType(typeof(string))]
-public class ToUpperFunction : FunctionBase
-{
-    public override object Eval(string functionName, object[] parameters)
-    {
-        CheckParametersAndThrowOnMissMatch(parameters);
-        return parameters[0].ToString().ToUpper();
-    }
-}
+`[Function("ToUpper", "Text", "Will change text to uppercase.")]`
+`[Parameter(1, "text", typeof(string))]`
+`[ReturnType(typeof(string))]`
+`public class ToUpperFunction : FunctionBase`
+`{`
+    `public override object Eval(string functionName, object[] parameters)`
+    `{`
+        `CheckParametersAndThrowOnMissMatch(parameters);`
+        `return parameters[0].ToString().ToUpper();`
+    `}`
+`}`
